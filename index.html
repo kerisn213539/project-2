@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Newton's Portfolio</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Kerali Newton</h1>
+    <p>IT Generalist • Automation Enthusiast • Server Builder</p>
+  </header>
+
+  <section id="projects">
+    <h2>Project 2</h2>
+    <div class="project">
+      <h3>📬 Gmail Auto-Responder</h3>
+      <details>
+  <summary>Challenges I Solved During Gmail Automation</summary>
+  <ul>
+    <li>
+      <strong>Missing <code>credentials.json</code> file:</strong>  
+      The script failed to authenticate because the required OAuth credentials file wasn’t found. I resolved this by correctly renaming the downloaded file and placing it in the project directory.
+    </li>
+    <li>
+      <strong>Double file extension issue (<code>.json.json</code>):</strong>  
+      Windows hid file extensions by default, causing a misnamed file. I enabled file extensions in File Explorer and renamed the file properly to <code>credentials.json</code>.
+    </li>
+    <li>
+      <strong>OAuth access blocked (Error 403):</strong>  
+      Google blocked sign-in because the app wasn’t verified. I learned to add myself as a test user in the OAuth consent screen to bypass this restriction during development.
+    </li>
+    <li>
+      <strong>Confusion between IAM roles and OAuth test users:</strong>  
+      I initially tried assigning IAM roles, thinking they were needed for Gmail API access. I later understood that OAuth test user configuration was the correct path for development access.
+    </li>
+    <li>
+      <strong>POP settings hidden in Gmail:</strong>  
+      I couldn’t find the POP enable option in Gmail settings. I discovered it was under “Forwarding and POP/IMAP” and accessed it via a direct link to Gmail’s advanced settings.
+    </li>
+    <li>
+      <strong>Incorrect POP server and port:</strong>  
+      Gmail import failed due to wrong server settings (<code>mail.gmail.com</code> and port <code>110</code>). I corrected it to <code>pop.gmail.com</code> and port <code>995</code> with SSL enabled.
+    </li>
+    <li>
+      <strong>Running pip commands inside Python shell:</strong>  
+      I mistakenly tried installing packages inside the Python interpreter. I learned to run pip commands in the terminal instead.
+    </li>
+  </ul>
+</details>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: keralinewtonk@outlook.com</p>
+    <p>GitHub: <a href="https://github.com/YOUR_USERNAME">github.com/YOUR_USERNAME</a></p>
+  </section>
+
+  <script src="../css/script.js"></script>
+</body>
+</html>
